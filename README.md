@@ -1,8 +1,8 @@
 # Resume Chatbot
 
-**[Chat with Charlie’s résumé](https://openclawmac-mini.tail672961.ts.net:8443/)** · Up to 20 questions per visitor per day (UTC).
+**[Chat with Charlie’s résumé](https://charlieyang1557.github.io/aboutme/resume/)** · Up to 20 questions per visitor per day (UTC).
 
-The live demo runs on a Mac mini with local retrieval and OpenAI. The setup below describes the repository version.
+GitHub Pages serves the chat and saved résumé notes. Live answers use local retrieval on a Mac mini and the OpenAI API. The setup below describes the repository version.
 
 A portfolio-ready RAG chatbot that answers questions about Charlie Yang's resume using hybrid retrieval and Claude.
 
