@@ -1,6 +1,6 @@
 # Resume Chatbot
 
-**[Chat with Charlie’s résumé](https://openclawmac-mini.tail672961.ts.net:8443/)** · Up to 5 questions per visitor per day (UTC).
+**[Chat with Charlie’s résumé](https://openclawmac-mini.tail672961.ts.net:8443/)** · Up to 20 questions per visitor per day (UTC).
 
 The live demo runs on a Mac mini with local retrieval and OpenAI. The setup below describes the repository version.
 
